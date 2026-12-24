@@ -8,15 +8,17 @@
 - **영문 이력서**: https://shiwoo-park.github.io/resume-eng/
 
 ## 자기소개
-기술은 사용자 가치를 실현하는 도구라 믿습니다. 제품 중심 개발과 기술부채 해소에 진심이며, 고객에게 의미있는 가치를 전달하고 회사에 실질적인 비즈니스 임팩트를 만드는 것을 중요하게 생각합니다.
+13년차 백엔드 엔지니어입니다. 현재 '다가올 양식산업의 미래'를 만드는 타이드풀에서 Dev Lead로서 3명 규모 팀을 이끌며, 제품 설계부터 AWS 인프라, 해외 현장 배포까지 책임지고 있습니다. 기술은 사용자 가치를 실현하는 도구라 믿으며, 기술부채 해소와 레거시 개선으로 팀이 더 빠르고 안정적으로 제품을 내놓을 수 있게 만드는 일에 강점이 있습니다. 팀에 AI 도입을 장려하고, 개인적으로도 모든 업무에서 AI 활용을 극대화하고자 노력합니다.
 
 ## 주요 역량
-- Python & Django & RDB 위주 웹 백엔드 개발 (약 10년)
+- Python & Django & RDB 기반 웹 백엔드 개발 (약 10년)
 - 백오피스 서비스 위주 프론트엔드 개발 (약 5년)
+- Dev Lead 경험: 3명 규모 팀 리딩, 스프린트 운영, 채용·면접
+- AWS · Terraform · Jenkins 기반 인프라 구축, 배포 자동화, 모니터링, IAM 보안 체계 수립
 - 기술부채 해소 및 레거시 개선 주도 경험
-- AWS 기반 DevOps 업무 경험 (인프라 구축, 배포 자동화, 모니터링)
-- 다양한 타직군과의 협업 및 소규모 팀 리딩 경험
-- 유저 임팩트, 빠른 속도, 품질 모두를 고려한 상황별 개발 설계 및 구현
+- 신규 제품 설계부터 런칭까지 전 과정 경험 (신사업 2건, FishScope 해외 현장 런칭)
+- AI 활용 극대화: 팀 내 AI 도입 장려, 개발·문서화·분석 등 모든 업무에 AI 도구 적극 활용
+- 유저 임팩트, 속도, 품질을 모두 고려한 상황별 설계 및 구현
 
 ## 학력
 - **한양 대학교 (ERICA)** - 컴퓨터 공학과 학사 졸업
@@ -25,27 +27,49 @@
 
 ## 경력
 
-### (주) 바로팜 - Senior Backend Software Engineer
-**기간**: 2024년 3월 ~ 현재
+### (주) 타이드풀 (컴퓨터 비전 AI 기반 스마트양식 - FISHSCOPE) - Dev Lead
+**기간**: 2026년 6월 ~ 현재
+
+**주요 업무**:
+- 개발자 3명 규모 팀 리딩 (스프린트 운영, 1:1, AI 리서치팀과 협업)
+- AWS 인프라 총괄 (IAM, RDS, S3/CloudFront, Terraform, Jenkins CI/CD)
+- 노르웨이 연어 양식장 비전 AI 어류 카운팅 시스템의 원격 배포 주도 (현지 설치 파트너와 협업)
+- 신규 제품의 아키텍처, 기술 스택, 로드맵 정의
+- 개발 인력 채용 및 외부 파트너사와의 기술 협의
+
+**주요 성과**:
+- 노르웨이 연어 양식장에 카메라 9대 규모의 FishScope Counter를 프로덕션 런칭 (하드웨어 지연에도 일정 준수)
+- 2개 제품의 dev/prod 클라우드 인프라를 처음부터 구축하고 FE/BE 배포 자동화
+- AWS 거버넌스·보안 체계 수립 (최소 권한 IAM, 미사용 리소스 정리, 취약점 조치)
+- 신규 서비스의 클라우드 아키텍처 설계 및 우선순위 기반 로드맵 수립
+- AI 에이전트 활용 문제 해결 방식으로 기술 면접 재설계
+
+**기술스택**: AWS (IAM, RDS, S3, CloudFront), Terraform, Jenkins
+
+---
+
+### (주) 바로팜 (약사용 의약품 주문 플랫폼) - Senior Backend Software Engineer
+**기간**: 2024년 3월 ~ 2026년 6월
 
 **주요 업무**:
 - 의약품 주문 플랫폼인 바로팜을 중심으로 하는 6개 이상의 관련 웹/앱 서비스용 백엔드 API 및 관리자용 프론트 개발 및 유지보수
 - 시니어 개발자로서 팀이 업무를 좀 더 효율적으로 할 수 있도록 다양한 업무 프로세스와 시스템 제안 및 적용
-- 서비스 운영중 개발팀 관련 이슈 문의 대응 및 문제 해결
-- 필요 시, 다양한 DevOps 업무 처리(신규 인프라 구축 및 배포 자동화 적용)
+- 운영환경 이슈 대응 및 문제 해결 (인프라 이슈 대응, 성능 개선, 버그 fix, 메모리 누수 등)
+- DevOps 업무 (신규 인프라 구축, 모니터링 설정 및 배포 자동화 적용)
 
 **주요 성과**:
 - 스펙과 용도가 모두 다른 크롤 서버(약 20대) 배포 자동화 (배포시간 30분 → 3분)
 - 개발 업무를 위한 기본 체계 확립 (주요 기술스택 버전업, 유닛 테스트 도입, API 스펙 페이지 개편, 에러 모니터링 강화 등)
 - 유저 활동 기반 실시간 보상 지급 시스템(a.k.a 미션플랫폼)을 직접 디자인하고 개발하여 마케팅팀의 니즈를 언제나 빠르게 제공
 - 프론트 공용 컴포넌트 개발로 백오피스 개발 시간 대폭 단축 (AI 도입까지 더하여 생산성 약 3배 향상)
-- 2개 신사업(도매간 거래 플랫폼, 약사->전문가 상담 플랫폼) 설계부터 런칭까지 전과정 참여: 각각 BE 업무 약 50%, 100% 담당
+- 2개 신사업 설계부터 런칭까지 전과정 참여: 도매간 거래 플랫폼 (BE 50%), 약사→전문가 상담 플랫폼 (BE 100% 담당)
+- ChatGPT, Cursor 등 AI 도구 활용하여 개인 및 팀 생산성을 극대화
 
 **기술스택**: Python, Django, DRF, FastAPI, Next.js, React.js, PostgreSQL, AWS, Terraform, Jenkins, ChatGPT, Cursor
 
 ---
 
-### (주) 버드뷰 (모바일 앱 화해) - Backend Developer (제품리뷰 도메인, Tech Lead)
+### (주) 버드뷰 (화해 - 화장품 성분기반 리뷰 플랫폼) - Backend Developer (제품리뷰 도메인, Tech Lead)
 **기간**: 2021년 8월 ~ 2023년 10월
 
 **주요 업무**:
@@ -66,7 +90,7 @@
 
 ---
 
-### (주) 샌드버드(Sendbird.Inc) - Software Engineer
+### (주) 샌드버드(Sendbird.Inc) - 메시지 SaaS 플랫폼 - Software Engineer
 **기간**: 2020년 10월 ~ 2021년 7월
 
 **주요 업무**:
@@ -75,37 +99,37 @@
 - B2B 고객 관리에 관련된 부서들(Accounting, Solutions engineer, Customer service)로부터 들어오는 다양한 요청 처리
 - 업무의 약 50% 정도에 영어 사용
 
-**기술스택**: Python, Javascript, Django, DRF, React.js, MySQL
+**기술스택**: Python, JavaScript, Django, DRF, React.js, MySQL
 
 ---
 
-### (주) 카카오 엔터테인먼트 - 페이지 서비스 개발팀, Software Engineer
+### (주) 카카오 엔터테인먼트 (카카오페이지 - 콘텐츠 플랫폼) - 페이지 서비스 개발팀, Software Engineer
 **기간**: 2016년 6월 ~ 2020년 9월
 
 **주요 업무**:
-- 카카오페이지 서비스 운영툴 풀스택 개발 및 유지보수
+- 다양한 서비스 요구사항별 백오피스 운영툴 풀스택 개발 및 유지보수
 - 앱 푸시 발송 시스템 개발 및 유지보수
-- 지속적인 멤버 변동속에 홀로 4년 반 동안 팀을 지키며 떠난이의 빈자리를 채우고, 새로온 분에게 온보딩을 지원하며 한 제품에 열정과 애착을 가지고 일을 했음
+- 4년 이상 팀을 지키며 떠난 분의 빈자리를 채우고, 새로온 분에게 온보딩을 지원하며 한 제품에 열정과 애착을 가지고 일을 했음
 - 다양한 부서(마케팅, 기획, 사업부 등)로부터의 서비스 문의 대응
 
 **주요 성과**:
 - 광고 Supply-side Platform 설계 및 개발 - 리워드 광고, 오퍼월, 리포트 생성 등
 - 운영 작업 예약 기능 개발 - 운영자들의 업무 편의성 향상에 기여
 - 퀘스트 플랫폼 개발 - 앱 내 유저 다양한 액션 수행 유도 및 리워드 지급
-- 타겟 유저 관리 시스템 개발 - 다양한 서비스의 유저 타겟팅에 활용
+- 타깃 유저 관리 시스템 개발 - 다양한 서비스의 유저 타깃팅에 활용
 - DB 샤딩 대응작업 (DB 라우터 수정 및 ORM 유틸 기능 개발)
 - Python-Django 프로젝트의 버전업 진행 경험 (언어 & 프레임워크)
 - 푸시발송 시스템 개발 - 수백만건 동시발송, 속도제어 기능 (Celery, Redis)
 - ES를 활용한 모니터링 강화 - Request Data, 유저 댓글
-- 메인 업무 중 레거시 프로젝트 포팅 병행 (4년반 동안 약 10% → 90% 달성)
+- 메인 업무 중 레거시 프로젝트 포팅 병행 (4년 이상, 약 10% → 90% 달성)
 - 배포 자동화 (Ansible, Jenkins)
 - 유닛 테스트 도입 (pytest)
 
-**기술스택**: Django, DRF, Celery, Spring Boot, MySQL, ES, Redis, JQuery, Vue.js
+**기술스택**: Django, DRF, Celery, Spring Boot, MySQL, ES, Redis, jQuery, Vue.js
 
 ---
 
-### 라인 플러스 - Software Engineer
+### (주) 라인 플러스 - Software Engineer
 **기간**: 2015년 9월 ~ 2016년 1월
 
 **주요 업무**:
@@ -118,7 +142,7 @@
 
 ---
 
-### 줌 인터넷 - 데이터 플랫폼 개발팀, 사원
+### (주) 줌 인터넷 - 데이터 플랫폼 개발팀, 사원
 **기간**: 2013년 12월 ~ 2015년 8월
 
 **주요 업무**:
@@ -131,7 +155,7 @@
 
 ## 주요 프로젝트
 
-### Zerobase 프론트엔드 스쿨 - Javascript 강의 촬영
+### Zerobase 프론트엔드 스쿨 - JavaScript 강의 촬영
 **역할**: 프론트엔드 스쿨 강사 (javascript)  
 **기간**: 2022년 5월 ~ 2022년 7월  
 **URL**: https://www.youtube.com/watch?v=VayJmgJ08bk
@@ -157,7 +181,7 @@
 ## 기술 스택
 
 ### Programming Language
-Python, Javascript(ES6), Java
+Python, JavaScript(ES6), Java
 
 ### Backend
 Django, Django REST framework, FastAPI, Celery, Spring, JPA
@@ -172,17 +196,9 @@ AWS, Terraform, Ansible, Elastic Stack, bash
 PostgreSQL, MySQL, Redis
 
 ### Project Management
-JIRA, Confluence, Jenkins, Github, Gitlab
+JIRA, Confluence, Jenkins, GitHub, Gitlab
 
 ## 관심사
-- 새로운 기술을 탐구 해보는것
-- 음악 (피아노, 기타, 아카펠라)
-- 게임, 캠핑
-
-## 소셜 링크
-- **GitHub**: https://github.com/Shiwoo-Park
-- **Facebook**: https://www.facebook.com/woozin23
-- **LinkedIn**: https://www.linkedin.com/in/shiwoopark
-- **Instagram**: https://www.instagram.com/silva23/
-- **Twitter**: https://twitter.com/jcoffeemilk
-
+- 새로운 경험 (배우는것, 보는것, 먹는것, 듣는것, 하는것)
+- 유튜브 시청 (정치/경제/환경 뉴스, 팟캐스트, 주식시황 분석, 게임 등)
+- 게임 플레이 (PS4, 닌텐도 스위치, 사이퍼즈 등)
