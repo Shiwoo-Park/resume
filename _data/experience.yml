@@ -1,7 +1,31 @@
 # Jobs
+- company: (주) 타이드풀 (FishScope - 비전 AI 기반 양식 솔루션)
+  position: Dev Lead
+  duration: 2026년 6월 &mdash; 현재
+  summary: |
+    책임 및 역할:
+    <ul>
+      <li>개발자 3명 규모 팀 리딩 (스프린트 운영, 1:1, AI 리서치팀과 협업)</li>
+      <li>AWS 인프라 총괄 (IAM, RDS, S3/CloudFront, Terraform, Jenkins CI/CD)</li>
+      <li>노르웨이 연어 양식장 비전 AI 어류 카운팅 시스템의 원격 배포 주도 (현지 설치 파트너와 협업)</li>
+      <li>신규 제품의 아키텍처, 기술 스택, 로드맵 정의</li>
+      <li>개발 인력 채용 및 외부 파트너사와의 기술 협의</li>
+    </ul>
+
+    주요 성과:
+    <ul>
+      <li>노르웨이 연어 양식장에 카메라 9대 규모의 FishScope Counter를 프로덕션 런칭 (하드웨어 지연에도 일정 준수)</li>
+      <li>2개 제품의 dev/prod 클라우드 인프라를 처음부터 구축하고 FE/BE 배포 자동화</li>
+      <li>AWS 거버넌스·보안 체계 수립 (최소 권한 IAM, 미사용 리소스 정리, 취약점 조치)</li>
+      <li>신규 서비스의 클라우드 아키텍처 설계 및 우선순위 기반 로드맵 수립</li>
+      <li>AI 에이전트 활용 문제 해결 방식으로 기술 면접 재설계</li>
+    </ul>
+
+    기술스택: AWS (IAM, RDS, S3, CloudFront), Terraform, Jenkins
+
 - company: (주) 바로팜 (약사용 의약품 주문 플랫폼)
   position: Senior Backend Software Engineer
-  duration: 2024년 3월 &mdash;
+  duration: 2024년 3월 &mdash; 2026년 6월
   summary: |
     책임 및 역할:
     <ul>
@@ -13,21 +37,21 @@
 
     주요 성과:
     <ul>
-      <li>스펙과 용도가 모두 다른 크롤 서버(약 20대) 배포 자동화 (배포시간 30분 -> 3분)</li>
+      <li>스펙과 용도가 모두 다른 크롤 서버(약 20대) 배포 자동화 (배포시간 30분 → 3분)</li>
       <li>개발 업무를 위한 기본 체계 확립 (주요 기술스택 버전업, 유닛 테스트 도입, API 스펙 페이지 개편, 에러 모니터링 강화 등)</li>
       <li>유저 활동 기반 실시간 보상 지급 시스템(a.k.a 미션플랫폼)을 직접 디자인하고 개발하여 마케팅팀의 니즈를 언제나 빠르게 제공</li>
       <li>프론트 공용 컴포넌트 개발로 백오피스 개발 시간 대폭 단축 (AI 도입까지 더하여 생산성 약 3배 향상)</li>
-      <li>2개 신사업 설계부터 런칭까지 전과정 참여: 도매간 거래 플랫폼 (BE 50%), 약사->전문가 상담 플랫폼 (BE 100% 담당)</li>
+      <li>2개 신사업 설계부터 런칭까지 전과정 참여: 도매간 거래 플랫폼 (BE 50%), 약사→전문가 상담 플랫폼 (BE 100% 담당)</li>
       <li>ChatGPT, Cursor 등 AI 도구 활용하여 개인 및 팀 생산성을 극대화</li>
     </ul>
 
-    기술스택: Python, Django, DRF, FastAPI, Next.js, React.js, PostgreSQL, AWS, Terraform, jenkins, ChatGPT, Cursor
+    기술스택: Python, Django, DRF, FastAPI, Next.js, React.js, PostgreSQL, AWS, Terraform, Jenkins, ChatGPT, Cursor
 
 - company: (주) 버드뷰 (화해 - 화장품 성분기반 리뷰 플랫폼)
   position: Backend Developer (제품리뷰 도메인, Tech Lead)
   duration: 2021년 8월 &mdash;  2023년 10월
   summary: |
-    책임
+    책임 및 역할:
     <ul>
       <li>제품, 리뷰 도메인 서비스 백엔드 개발 및 유지보수</li>
       <li>TechLead - 과제 검토 부터 런칭까지 기술 참모 역할</li>
@@ -35,7 +59,7 @@
       <li>면접관 활동: 신입, 경력 개발자 채용</li>
     </ul>
 
-    성과
+    주요 성과:
     <ul>
       <li>JIRA workflow 개선 및 automation 적용(슬랙 알림)으로 팀 코드 리뷰 편의 증진</li>
       <li>"화해 어워드" 백엔드 구조 개선 (테이블 통합, 서비스 노출제어 기능 추가)</li>
@@ -60,38 +84,38 @@
       <li>B2B 고객 관리에 관련된 부서들(Accounting, Solutions engineer, Customer service) 로부터 들어오는 다양한 요청 처리</li>
     </ul>
 
-    기술스택: Python, Javascript, Django, DRF, React.js, MySQL
+    기술스택: Python, JavaScript, Django, DRF, React.js, MySQL
 
-- company: (주) 카카오 엔터테인먼트 (카카오페이지 - 컨텐츠 플랫폼)
+- company: (주) 카카오 엔터테인먼트 (카카오페이지 - 콘텐츠 플랫폼)
   position: 페이지 서비스 개발팀, Software Engineer
   duration: 2016년 6월 &mdash; 2020년 9월
   summary: |
-    책임
+    책임 및 역할:
     <ul>
       <li>다양한 서비스 요구사항별 백오피스 운영툴 풀스택 개발 및 유지보수</li>
       <li>앱 푸시 발송 시스템 개발 및 유지보수</li>
-      <li>4년 반 동안 팀을 지키며 떠난 분의 빈자리를 채우고, 새로온 분에게 온보딩을 지원하며 한 제품에 열정과 애착을 가지고 일을 했음</li>
+      <li>4년 이상 팀을 지키며 떠난 분의 빈자리를 채우고, 새로온 분에게 온보딩을 지원하며 한 제품에 열정과 애착을 가지고 일을 했음</li>
       <li>다양한 부서(마케팅, 기획, 사업부 등) 로부터의 서비스 문의 대응</li>
     </ul>
 
-    성과
+    주요 성과:
     <ul>
       <li>광고 Supply-side Platform 설계 및 개발 - 리워드 광고, 오퍼월, 리포트 생성 등</li>
       <li>운영 작업 예약 기능 개발 - 운영자들의 업무 편의성 향상에 기여</li>
       <li>퀘스트 플랫폼 개발 - 앱 내 유저 다양한 액션 수행 유도 및 리워드 지급</li>
-      <li>타겟 유저 관리 시스템 개발 - 다양한 서비스의 유저 타겟팅에 활용</li>
+      <li>타깃 유저 관리 시스템 개발 - 다양한 서비스의 유저 타깃팅에 활용</li>
       <li>DB 샤딩 대응작업 (DB 라우터 수정 및 ORM 유틸 기능 개발)</li>
       <li>Python-Django 프로젝트의 버전업 진행 경험 (언어 & 프레임워크)</li>
       <li>푸시발송 시스템 개발 - 수백만건 동시발송, 속도제어 기능 (Celery, Redis)</li>
       <li>ES를 활용한 모니터링 강화 - Request Data, 유저 댓글</li>
-      <li>메인 업무 중 레거시 프로젝트 포팅 병행 (4년반 동안 약 10% -> 90% 달성)</li>
+      <li>메인 업무 중 레거시 프로젝트 포팅 병행 (4년 이상, 약 10% → 90% 달성)</li>
       <li>배포 자동화 (Ansible, Jenkins)</li>
       <li>유닛 테스트 도입 (pytest)</li>
     </ul>
 
-    기술스택: Django, DRF, Celery, Spring Boot, MySQL, ES, Redis, JQuery, Vue.js
+    기술스택: Django, DRF, Celery, Spring Boot, MySQL, ES, Redis, jQuery, Vue.js
 
-- company: 라인 플러스
+- company: (주) 라인 플러스
   position: Software Engineer
   duration: 2015년 9월 &mdash; 2016년 1월
   summary: |
@@ -105,7 +129,7 @@
 
     기술스택: Node.js, MySQL, WordPress
 
-- company: 줌 인터넷
+- company: (주) 줌 인터넷
   position: 데이터 플랫폼 개발팀, 사원
   duration: 2013년 12월 &mdash; 2015년 8월
   summary: |

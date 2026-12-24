@@ -48,7 +48,7 @@
             <h2>{{ site.resume_title }}</h2>
           </header>
           <div class="resume-item">
-            <p class="resume-item-copy">{{ site.resume_header_intro }}</p>
+            <div class="resume-item-copy">{{ site.resume_header_intro }}</div>
           </div>
         </section>
 
@@ -89,7 +89,7 @@
           <h4 class="resume-item-details" itemprop="description">
             {{ job.position }} &bull; {{ job.duration }}
           </h4>
-          <p class="resume-item-copy">{{ job.summary }}</p>
+          <div class="resume-item-copy">{{ job.summary }}</div>
         </div>
         <!-- end of resume-item -->
         {% endfor %}
@@ -147,7 +147,7 @@
           <h4 class="resume-item-details" itemprop="description">
             {{ project.role }} &bull; {{ project.duration }}
           </h4>
-          <p class="resume-item-copy">{{ project.description }}</p>
+          <div class="resume-item-copy">{{ project.description }}</div>
         </div>
         {% endfor %}
       </section>
@@ -258,16 +258,6 @@
       </section>
       <!-- end Print Social Links -->
       {% endif %}
-
-      <footer class="page-footer">
-        <p class="footer-line">
-          Made by
-          <a href="http://twitter.com/jglovier">@jglovier</a>
-          . Fork me on
-          <a href="https://github.com/jglovier/resume-template">GitHub</a>
-          .
-        </p>
-      </footer>
     </div>
   </body>
 </html>

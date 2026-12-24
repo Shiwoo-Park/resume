@@ -1,7 +1,7 @@
 # Skills
 
 - skill: Programming Language
-  description: Python, Javascript(ES6), Java
+  description: Python, JavaScript(ES6), Java
 
 - skill: Backend
   description: Django, Django REST framework, FastAPI, Celery, Spring, JPA
@@ -16,4 +16,4 @@
   description: PostgreSQL, MySQL, Redis
 
 - skill: Project Management
-  description: JIRA, Confluence, Jenkins, Github, Gitlab
+  description: JIRA, Confluence, Jenkins, GitHub, Gitlab
